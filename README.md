@@ -119,4 +119,4 @@ Error:
 
 ### Colección Postman
 
-Importar `postman/policy-service.postman_collection.json` (11 requests: CRUD completo + casos de error 400/404/409, con variable `baseUrl` preconfigurada).
+Importar `postman/policy-service.postman_collection.json` (CRUD completo, con variable `baseUrl` preconfigurada).
