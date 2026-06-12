@@ -56,7 +56,7 @@ El reporte HTML de JaCoCo queda en:
 target/site/jacoco/index.html
 ```
 
-### Evidencia de ejecución
+### Tests de ejecución
 
 ![Resultado de los tests](docs/evidencia-tests.png)
 
