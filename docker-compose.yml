@@ -1,0 +1,18 @@
+services:
+  policy-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: policy-service:1.0.0
+    container_name: policy-service
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_R2DBC_URL: r2dbc:h2:mem:///policydb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/api/v1/policies"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
