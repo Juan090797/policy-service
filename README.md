@@ -33,13 +33,6 @@ La API queda disponible en `http://localhost:8080`. Para detener:
 docker compose down
 ```
 
-Construcción manual de la imagen (multi-stage: Maven para compilar, JRE Alpine con usuario no root para ejecutar):
-
-```bash
-docker build -t policy-service:1.0.0 .
-docker run -p 8080:8080 policy-service:1.0.0
-```
-
 La base H2 en memoria se crea al arrancar ejecutando `schema.sql` y se puebla con 3 pólizas de ejemplo desde `data.sql`.
 
 ## Tests y Cobertura
